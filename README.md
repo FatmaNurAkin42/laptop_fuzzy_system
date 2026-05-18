@@ -103,7 +103,7 @@ Ornek test senaryolarini calistirmak icin:
 python test_cases.py
 ```
 
-## Sunumda Vurgulanabilecek Noktalar
+## Önemli Noktalar
 
 - Proje yalnizca arayuz degil, karar destek sistemi olarak tasarlanmistir.
 - Sistem kesin esikler yerine bulanik uyelik fonksiyonlari kullanir.
@@ -112,10 +112,3 @@ python test_cases.py
 - Aktif kurallarin aktivasyon dereceleri gosterildigi icin sistemin karar sureci aciklanabilirdir.
 - Hazir senaryo karsilastirmalari sayesinde sistemin farkli kosullardaki davranisi kolayca gosterilebilir.
 
-## Teslim Kontrol Listesi
-
-- Kaynak kodlar: `app.py`, `fuzzy_logic.py`, `test_cases.py`
-- Rapor: `report/Laptop_Fuzzy_System_Proje_Raporu.docx`
-- README: `README.md`
-- Gereksinimler: `requirements.txt`
-- GitHub teslimi icin klasor public bir depoya yuklenmelidir.
